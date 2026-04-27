@@ -1,0 +1,52 @@
+# ── Secrets / env ──────────────────────────────────────
+.env
+.env.*
+!.env.example
+api/.env
+api/.env.*
+!api/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# ── Python ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# ── Node / Frontend ────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/node_modules/
+*.log
+npm-debug.log*
+
+# ── Supabase CLI ───────────────────────────────────────
+supabase/.temp/
+supabase/.branches/
+
+# ── Database one-off scripts (มี hardcoded credentials) ─
+database/*.py
+
+# ── Local-only files ──────────────────────────────────
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+.claude/settings.local.json
+.claude/settings.json
+
+# ── Large source assets / debug dumps ──────────────────
+*.xlsx
+response*.json
+SENA*.png
+SENA*.jpg
+sena.jpg
+
+# ── Build artifacts ────────────────────────────────────
+*.pid
+*.tsbuildinfo

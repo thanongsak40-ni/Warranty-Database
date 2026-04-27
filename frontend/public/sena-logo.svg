@@ -1,0 +1,19 @@
+<svg viewBox="0 0 220 140" xmlns="http://www.w3.org/2000/svg">
+  <!-- Teal triangular shapes -->
+  <!-- Top region (left+center upper) -->
+  <polygon points="0,0 220,0 158,42 110,10 62,42" fill="#4ECAC0"/>
+  <!-- Bottom region -->
+  <polygon points="0,84 62,42 110,74 158,42 220,84" fill="#4ECAC0"/>
+  <!-- Left side gap triangle -->
+  <polygon points="0,0 62,42 0,84" fill="#4ECAC0"/>
+  <!-- Right side triangle (slightly darker shade) -->
+  <polygon points="220,0 220,84 158,42" fill="#35B8AE"/>
+  <!-- White diamond center -->
+  <polygon points="62,42 110,10 158,42 110,74" fill="white"/>
+  <!-- SENA text -->
+  <text x="110" y="50" text-anchor="middle" font-size="20" font-weight="700"
+        fill="#5A5A5A" font-family="'Arial','Helvetica Neue',sans-serif" letter-spacing="2.5">SENA</text>
+  <!-- DEVELOPMENT text -->
+  <text x="110" y="118" text-anchor="middle" font-size="11" font-weight="500"
+        fill="#5A5A5A" font-family="'Arial','Helvetica Neue',sans-serif" letter-spacing="5.5">DEVELOPMENT</text>
+</svg>
